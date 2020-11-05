@@ -2,6 +2,8 @@
 
         Contoh: useradd myrnaaa
 
+       ![](https://1.bp.blogspot.com/-MRLQmfY50Ao/X6OU4ubzA_I/AAAAAAAAqWk/tBxrgA0zP6oHkFZisFMLxbuiJrzLpAt9ACLcBGAsYHQ/s352/Screenshot_22.png)
+
 2.	Lalu membuat group baru dengan perintah **groupadd.**
 
         Contoh: groupadd direktur_kerjasama
