@@ -30,3 +30,8 @@
 
 
        ![](https://1.bp.blogspot.com/-tsPv6fHjFKU/X6OVjyRFrwI/AAAAAAAAqW8/a0R05LpmSygra6iA6lLFxSAW-MAzaenPQCLcBGAsYHQ/s341/Screenshot_26.png)
+
+6.     Inilah hasilnya
+
+
+      ![](https://1.bp.blogspot.com/-TGRutpky6Mo/X6Oc4dPXgRI/AAAAAAAAqXM/Zn9oqo5l-oMMnSz1_7iw8rFN3mK5uqNmQCLcBGAsYHQ/s795/Screenshot_3.png)
